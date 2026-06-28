@@ -914,6 +914,25 @@ const saveConfig = () => {
   opacity: 0.85;
 }
 
+@media (max-width: 480px) {
+  .nav-tabs-custom {
+    gap: 0.85rem;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none; /* Firefox */
+    -ms-overflow-style: none;  /* IE and Edge */
+  }
+  .nav-tabs-custom::-webkit-scrollbar {
+    display: none; /* Safari and Chrome */
+  }
+  .tab-btn {
+    font-size: 0.72rem;
+    letter-spacing: 0.2px;
+    flex-shrink: 0;
+  }
+}
+
 /* Duration selection buttons */
 .duration-btn {
   transition: all 0.2s ease;
