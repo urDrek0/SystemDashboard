@@ -25,7 +25,8 @@ const messages = {
       multipleView: 'Multiple View',
       singleView: 'Single View',
       settings: 'Settings',
-      servoPtz: 'Servo (PTZ)'
+      servoPtz: 'Servo (PTZ)',
+      waiting: 'Waiting for Stream...'
     },
     devices: {
       title: 'Devices'
@@ -225,7 +226,8 @@ const messages = {
       multipleView: 'Tampilan Grid',
       singleView: 'Tampilan Tunggal',
       settings: 'Pengaturan',
-      servoPtz: 'Servo (PTZ)'
+      servoPtz: 'Servo (PTZ)',
+      waiting: 'Menunggu Aliran Video...'
     },
     devices: {
       title: 'Perangkat'
